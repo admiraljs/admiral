@@ -13,7 +13,7 @@
     "url": "https://github.com/admiraljs/admiral/issues"
   },
   "dependencies": {
-    "admiral-integration-mocha": "^0.0.1",
+    "admiral-integration-mocha": "^0.3.0",
     "admiral-target-local": "^0.0.1",
     "admiral-unit-mocha": "^0.0.1",
     "flvr": "0.1.5",
